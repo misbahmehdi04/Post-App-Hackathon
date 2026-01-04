@@ -1,0 +1,563 @@
+/* Navigation Bar - Colors Updated */
+.navbar {
+    background: rgba(0,0,0,0.4);
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(149, 44, 157, 0.3);
+    border-bottom: 2px solid #ac28b3;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #70157b;
+    text-shadow: 0 0 10px rgba(117, 30, 112, 0.5);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #a63d93;
+    background: rgba(0, 230, 230, 0.1);
+    box-shadow: 0 0 15px rgba(153, 53, 146, 0.3);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* User Name Display */
+#userEmail {
+    font-weight: 600;
+    color: white;
+    background: rgba(0, 230, 230, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    margin-right: 0.5rem;
+    border: 1px solid #5aa1a1;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Category Tabs */
+.category-tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.category-tab {
+    padding: 0.5rem 1.5rem;
+    background: rgba(0,0,0,0.4);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: white;
+    border: 1px solid rgba(0, 230, 230, 0.3);
+}
+
+.category-tab:hover, .category-tab.active {
+    background: linear-gradient(90deg, #640961, #754675);
+    color: white;
+    border-color: #691a49;
+    box-shadow: 0 0 15px rgba(72, 12, 66, 0.4);
+}
+
+/* Posts Grid */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.post-card {
+    background: rgba(0,0,0,0.4);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(178, 78, 187, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(189, 83, 175, 0.2);
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(204, 118, 168, 0.4);
+    border-color: #a473a0;
+}
+
+.post-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid rgba(163, 51, 143, 0.3);
+}
+
+.post-content {
+    padding: 1.5rem;
+}
+
+.post-category {
+    display: inline-block;
+    padding: 0.25rem 1rem;
+    background: rgba(0, 230, 230, 0.1);
+    border-radius: 15px;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+    color: #ac55aa;
+    border: 1px solid #ac2497;
+}
+
+.post-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: #00e6e6;
+}
+
+.post-text {
+    color: #ddd;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Post Footer Layout */
+.post-footer {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(163, 59, 156, 0.3);
+}
+
+.post-author {
+    font-size: 0.875rem;
+    color: #aaa;
+}
+
+.post-time {
+    font-size: 0.8rem;
+    color: #888;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.post-actions {
+    display: flex;
+    gap: 0.5rem;
+    justify-self: end;
+}
+
+/* Buttons */
+.btn {
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #c362b9, #bb60a6);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(124, 49, 122, 0.5);
+}
+
+.btn-secondary {
+    background: rgba(108, 117, 125, 0.8);
+    color: white;
+    border: 1px solid #666;
+}
+
+.btn-secondary:hover {
+    background: rgba(84, 91, 98, 0.8);
+}
+
+.btn-danger {
+    background: linear-gradient(90deg, #ff4d4d, #ff3333);
+    color: white;
+}
+
+.btn-danger:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 77, 77, 0.5);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: rgba(0,0,0,0.9);
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 2px solid #a1639f;
+    box-shadow: 0 0 30px rgba(157, 64, 162, 0.4);
+}
+
+.modal-content h2 {
+    color: #00e6e6;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #00e6e6;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(159, 86, 148, 0.5);
+    border-radius: 5px;
+    font-size: 1rem;
+    color: white;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #805087;
+    box-shadow: 0 0 10px rgba(167, 91, 162, 0.3);
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 2rem;
+}
+
+.image-preview {
+    margin-top: 1rem;
+}
+
+.image-preview img {
+    max-width: 200px;
+    border-radius: 5px;
+    border: 1px solid #9a47a5;
+}
+
+/* Loading State */
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: #8c4a88;
+    font-size: 1.1rem;
+    grid-column: 1 / -1;
+}
+
+/* No Posts State */
+.no-posts {
+    text-align: center;
+    padding: 3rem;
+    color: #888;
+    grid-column: 1 / -1;
+}
+
+.no-posts i {
+    margin-bottom: 1rem;
+    color: #622e56;
+    font-size: 3rem;
+}
+
+.no-posts h3 {
+    margin-bottom: 0.5rem;
+    color: #a856ae;
+}
+
+.no-posts p {
+    color: #aaa;
+}
+
+/* Error State */
+.error {
+    text-align: center;
+    padding: 2rem;
+    color: #ff4d4d;
+    grid-column: 1 / -1;
+    background: rgba(255, 77, 77, 0.1);
+    border-radius: 10px;
+    border: 1px solid #ff4d4d;
+}
+
+/* Body Background */
+body {
+    background: #1c1c22;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* File Input Styling */
+input[type="file"] {
+    background: rgba(255,255,255,0.1);
+    padding: 0.75rem;
+    border-radius: 5px;
+    border: 1px solid rgba(135, 65, 127, 0.5);
+    color: white;
+    width: 100%;
+    cursor: pointer;
+}
+
+input[type="file"]::file-selector-button {
+    background: linear-gradient(90deg, #007bff, #00e6e6);
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.3);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(117, 43, 118, 0.5);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(108, 23, 77, 0.7);
+}
+
+/* Add this to your home.css */
+
+/* Post Text Container */
+.post-text-container {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.post-text {
+    color: #ddd;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Max 4 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: pre-wrap;
+}
+
+/* Read More Button */
+.read-more-btn {
+    background: transparent;
+    border: none;
+    color: #b37db1;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 5px 0;
+    text-decoration: underline;
+    transition: all 0.3s;
+}
+
+.read-more-btn:hover {
+    color: #6d3b69;
+    text-shadow: 0 0 10px rgba(79, 26, 74, 0.5);
+}
+
+/* Full Post Modal Specific */
+.full-post-content {
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 15px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 8px;
+    border: 1px solid rgba(51, 22, 55, 0.3);
+}
+
+/* Edit Button */
+.btn-edit {
+    background: rgba(81, 9, 69, 0.2);
+    color: #6d556d;
+    border: 1px solid rgba(104, 9, 101, 0.5);
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.btn-edit:hover {
+    background: rgba(131, 11, 144, 0.3);
+    transform: scale(1.05);
+}
+
+/* User Name in Post */
+.user-name {
+    font-weight: 600;
+    color: #c68cc7;
+    margin-right: 10px;
+}
+
+/* Add to home.css */
+
+/* Make post card clickable */
+.post-card {
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(140, 57, 134, 0.4);
+    border-color: #549090;
+}
+
+/* Post text container */
+.post-text-container {
+    position: relative;
+}
+
+.post-text {
+    color: #ddd;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: pre-wrap;
+}
+
+/* Read More button */
+.read-more-btn {
+    background: transparent;
+    border: none;
+    color: #6a5066;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 5px 0;
+    text-decoration: underline;
+    transition: all 0.3s;
+    display: block;
+    margin-top: 5px;
+}
+
+.read-more-btn:hover {
+    color: #b35ca6;
+    text-shadow: 0 0 10px rgba(84, 15, 67, 0.5);
+}
+
+/* Edit button */
+.btn-edit {
+    background: rgba(139, 30, 130, 0.2);
+    color: #aa789e;
+    border: 1px solid rgba(131, 13, 135, 0.5);
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.btn-edit:hover {
+    background: rgba(41, 13, 40, 0.3);
+    transform: scale(1.05);
+}
+
+/* User name in post */
+.user-name {
+    font-weight: 600;
+    color: #c68cc6;
+    margin-right: 10px;
+}
